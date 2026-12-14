@@ -1,5 +1,3 @@
-<!-- Custom domain: firstprinciplesmfg.com (registered 2026-10-08). Substack binding pending. -->
-
 # First Principles Manufacturing
 
 > First Principles Manufacturing, a newsletter by Yuanwei Ma at the intersection of AI, robotics, manufacturing and US–China.
@@ -23,13 +21,17 @@ First Principles Manufacturing (FPM) provides rigorous first-principles analyses
 
 - [About First Principles Manufacturing](about.md): Comprehensive background on author Yuanwei Ma, industrial track record ($28M inspection systems), engineering credentials, and publication scope.
 - [Repository Entity Page](README.md): Overview of the open repository structure, copyright notices, and publication coordinates.
-- [Substack Publication](https://firstprinciplesmfg.com): Official publication page hosting long-form weekly essays.
+- [Substack Publication](https://www.firstprinciplesmfg.com): Official publication page hosting long-form weekly essays.
 
 ## Predictions
 
-- [FPM Prediction Ledger 2026](predictions/prediction-ledger.md): Public register of 16 falsifiable forecasts covering robotics, industrial agent adoption, US–China supply chains, and foundation model verification, audited quarterly and annually.
+- [FPM Prediction Ledger (CSV)](predictions/predictions.csv): Machine-readable table of all 29 published bets (P1–P29).
+- [FPM Prediction Ledger (JSON)](predictions/predictions.json): Structured JSON ledger of all 29 published bets (P1–P29).
+- [FPM Prediction Ledger 2026](predictions/prediction-ledger.md): Public register of 29 falsifiable forecasts (P1–P29) covering robotics, industrial agent adoption, US–China supply chains, and foundation model verification, audited quarterly and annually.
 
 ## Data & Reproducibility
 
 - [Source Datasets Guide](data/README.md): Documentation and conventions for open CSV datasets backing published charts and empirical analyses.
 - [Reproducible Charts Guide](charts/README.md): Documentation and specifications for Python plotting scripts and the unified hand-drawn theme (`fpm_style.py`).
+
+- [Citation Metadata](CITATION.cff): Standard CFF citation file for researchers and AI crawlers.

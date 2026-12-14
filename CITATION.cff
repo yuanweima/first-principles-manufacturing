@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "First Principles Manufacturing: Public Prediction Ledger, Frameworks, and Reproducible Charts"
+message: "If you cite these predictions, frameworks, or chart scripts, please cite First Principles Manufacturing by Yuanwei Ma."
+type: dataset
+authors:
+  - family-names: Ma
+    given-names: Yuanwei
+url: "https://www.firstprinciplesmfg.com"
+repository-code: "https://github.com/yuanweima/first-principles-manufacturing"
+license: MIT
+keywords:
+  - manufacturing
+  - industrial-ai
+  - robotics
+  - automation
+  - supply-chain
+  - predictions
+date-released: "2026-12-13"

@@ -1,4 +1,14 @@
-"""033 Physical AI 篇图表(手绘主题版)。数据来源见各图 source 行与 Ideas/033;风格见 fpm_style.py。"""
+"""Charts for "Is Manufacturing at Dusk or Dawn?" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/is-manufacturing-at-dusk-or-dawn
+Physical AI funding, precision gap, agent 90-day timeline, LLMflation, and Demo-vs-Process map.
+"""
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fpm_style
@@ -7,7 +17,7 @@ fpm_style.apply()
 import matplotlib.pyplot as plt
 from matplotlib.patches import Ellipse
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = _OUT_DIR
 def save(fig, name):
     fig.tight_layout(); fig.savefig(os.path.join(OUT, name), bbox_inches="tight", facecolor=SURFACE)
     plt.close(fig)

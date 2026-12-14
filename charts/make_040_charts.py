@@ -1,8 +1,14 @@
-"""040「封顶的被拉平，敞开的被拉开」篇图表(手绘主题)。
-Chart 1 = 事件时间线(数据:日期全部有出处,见图注与 Research/2026-09-26-040-ai-math-frontier-sources.md)
-Chart 2 = 客服研究三档增益(数据:Brynjolfsson, Li & Raymond, QJE 2025,摘要级数字)
-Chart 3 = T07 论点图:终点是否事先定义 × 裁判一次多少钱(定性,裸轴,作者判断;档案 Charts/T07)
-运行:/usr/bin/python3 Assets/charts/make_040_charts.py(本机该解释器带 matplotlib)"""
+"""Charts for "The Millennium Problem Was the Easy Part" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/the-millennium-problem-was-the-easy
+AI math timeline, capped-work compression, and capped-vs-open work map.
+"""
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
 import sys, os
 from datetime import datetime as dt, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -13,7 +19,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 from matplotlib.patches import Ellipse, FancyArrowPatch
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = _OUT_DIR
 def save(fig, name):
     fig.tight_layout(); fig.savefig(os.path.join(OUT, name), bbox_inches="tight", facecolor=SURFACE)
     plt.close(fig)

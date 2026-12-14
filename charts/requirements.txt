@@ -1,0 +1,4 @@
+# 论点图脚本重跑环境(2026-10-31 在 Linux / Python 3.12.3 干净 venv 验证,17 个脚本全通过)
+# pip install -r Assets/charts/requirements.txt
+matplotlib==3.11.2
+numpy==2.5.4

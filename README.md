@@ -45,10 +45,11 @@ The 10 living analytical frameworks developed across FPM essays:
 ## Repository Navigation
 
 - [`frameworks/`](frameworks/) — Markdown essays for all 10 analytical frameworks.
-- [`predictions/`](predictions/) — Public prediction register ([`predictions/prediction-ledger.md`](predictions/prediction-ledger.md)), tracking 16 falsifiable forecasts with verifiable conditions.
-- [`charts/`](charts/) — Python plotting scripts and [`charts/fpm_style.py`](charts/fpm_style.py) (hand-drawn Matplotlib visual identity).
+- [`predictions/`](predictions/) — Public prediction register ([`predictions/prediction-ledger.md`](predictions/prediction-ledger.md)), plus machine-readable [`predictions.csv`](predictions/predictions.csv) and [`predictions.json`](predictions/predictions.json), tracking **29 falsifiable forecasts (P1–P29)** with verifiable conditions.
+- [`charts/`](charts/) — 20 reproducible Python plotting scripts from published essays, [`charts/fpm_style.py`](charts/fpm_style.py), and open font assets.
 - [`data/`](data/) — Source CSV datasets backing published empirical analyses.
 - [`about.md`](about.md) — Comprehensive background on author Yuanwei Ma ($28M in deployed inspection platforms, patents, national standards), publication scope, and core philosophy.
+- [`CITATION.cff`](CITATION.cff) — Standard machine-readable citation metadata.
 - [`llms.txt`](llms.txt) — Machine-readable index formatted per [llmstxt.org](https://llmstxt.org/) specification for LLM retrieval and search indexing.
 
 ---

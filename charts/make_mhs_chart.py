@@ -1,7 +1,14 @@
-"""MHS 简评配图: 三层控制环频率阶梯 — MHS 活在哪一层, 够不到哪一层。
-示意+规格混合: 频率带为公开规格(伺服 1-4kHz / UR RTDE 500Hz / MCP 往返数百 ms),
-定位为定性判断。快端(接触任务)agent 够不到, 最慢端(批间漂移)恰是 agent 地盘。
+"""Charts for "MHS: Three Questions, One and a Half Answered" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/mhs-three-questions-one-and-a-half
+Three-layer control-loop frequency ladder showing where MHS operates.
 """
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fpm_style
@@ -9,7 +16,7 @@ from fpm_style import BLUE, ORANGE, INK, INK2, MUTED, SURFACE, strip
 fpm_style.apply()
 import matplotlib.pyplot as plt
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = _OUT_DIR
 
 fig, ax = plt.subplots(figsize=(8.8, 4.9), dpi=200)
 ax.set_xscale("log")

@@ -1,11 +1,16 @@
-"""Idea 039「摊销还是推迟」三张论点图。
-
-诚实规则(Charts/README):三张全部是**预测的形状**,不是实测数据。
-因此一律裸轴(无刻度值),图注标 "qualitative — author's prediction"。
-一旦 P1/P2 被真实实验测出来,应另画数据图,不要往这三张上填数。
-
-用法: python3 make_039_charts.py
+"""Charts for "Amortize or Defer" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/amortize-or-defer
+Amortize-vs-defer exponential axes plus P1 constraint-novelty and P2 latency-crossover curves.
 """
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import matplotlib.pyplot as plt
 import fpm_style
@@ -13,7 +18,7 @@ from fpm_style import BLUE, ORANGE, INK, INK2, MUTED
 
 fpm_style.apply()
 
-OUT = "."
+OUT = _OUT_DIR
 NOTE = "qualitative — author's prediction, not measured data"
 
 

@@ -1,8 +1,14 @@
-"""036《同一次产能转移，两本账》数据图 ×2。
-主图: 年度货物贸易顺差(柱, 海关总署) vs 工业产能利用率(线, 统计局) —— 出口吸纳到顶、产线照样空转。
-副图: 光伏组件价格 2022–2026 —— 价格战的一根线。
-数据出处逐点注释在下方; ⚠️ 标记的点成文前须二次点核。
+"""Charts for "Two Ledgers, One Price" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/two-ledgers-one-price
+China manufacturing trade surplus, PPI thermometer, PV price-war trajectory, and two-chain comparison.
 """
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fpm_style
@@ -10,7 +16,7 @@ from fpm_style import BLUE, ORANGE, INK, INK2, MUTED, SURFACE, strip
 fpm_style.apply()
 import matplotlib.pyplot as plt
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = _OUT_DIR
 def save(fig, name):
     fig.tight_layout(); fig.savefig(os.path.join(OUT, name), bbox_inches="tight", facecolor=SURFACE)
     plt.close(fig)

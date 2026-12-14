@@ -1,7 +1,14 @@
-"""037 Engineering the Map 篇图表(手绘主题版)。
-Chart 6 = T01 地图 + 拖动箭头:轴不是天定的——仿真/空跑把失败变可逆(向左拖),在线复检把验证变便宜(向下拖)。
-底图打点与 make_033_charts.py Chart 5 完全一致(T01 档案);只新增箭头与去毛刺工位的"拖后位置"。
-定性放置,无刻度,作者判断(Charts/README 诚实规则)。"""
+"""Charts for "Engineering the Map" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/engineering-the-map
+How engineering moves high-consequence tasks into the automatable quadrant.
+"""
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fpm_style
@@ -10,7 +17,7 @@ fpm_style.apply()
 import matplotlib.pyplot as plt
 from matplotlib.patches import Ellipse, FancyArrowPatch
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = _OUT_DIR
 def save(fig, name):
     fig.tight_layout(); fig.savefig(os.path.join(OUT, name), bbox_inches="tight", facecolor=SURFACE)
     plt.close(fig)

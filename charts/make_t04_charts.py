@@ -1,5 +1,14 @@
-"""T04 自动化率 vs 变体×柔性(跨行业论点图) + IFR 密度定量副图。
-依据: Charts/T04-automation-vs-variety.md + Research/2026-08-25-automation-vs-variety-evidence.md"""
+"""Charts for "The Shape of Organizations" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/the-shape-of-organizations
+Cross-industry automation rate vs. variety/flexibility map and IFR robot density chart.
+"""
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fpm_style
@@ -7,7 +16,7 @@ from fpm_style import BLUE, ORANGE, INK, INK2, MUTED, SURFACE, strip
 fpm_style.apply()
 import matplotlib.pyplot as plt
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = _OUT_DIR
 def save(fig, name):
     fig.tight_layout(); fig.savefig(os.path.join(OUT, name), bbox_inches="tight", facecolor=SURFACE)
     plt.close(fig)

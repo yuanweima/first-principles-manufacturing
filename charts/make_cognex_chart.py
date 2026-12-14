@@ -1,5 +1,14 @@
-"""Cognex × RealSense 简评示意图:谁拥有哪一层(无数据示意,手绘主题)。
-事实出处见 Drafts/2026-09-23-cognex-realsense-zh.md 文件头 %%C%% ①。"""
+"""Charts for "I Saw This Startup Three Times at IMTS" (First Principles Manufacturing).
+Essay: https://www.firstprinciplesmfg.com/p/i-saw-this-startup-three-times-at
+Stack ownership diagram for Cognex x RealSense and industrial 3D vision.
+"""
+import os as _os, sys as _sys
+_CHARTS_ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_OUT_DIR = _os.path.join(_CHARTS_ROOT, 'out')
+_os.makedirs(_OUT_DIR, exist_ok=True)
+if _CHARTS_ROOT not in _sys.path:
+    _sys.path.insert(0, _CHARTS_ROOT)
+
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fpm_style
@@ -8,7 +17,7 @@ fpm_style.apply()
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = _OUT_DIR
 
 fig, ax = plt.subplots(figsize=(7.6, 5.2), dpi=200)
 ax.set_xlim(0, 10); ax.set_ylim(0, 10); ax.axis("off")
